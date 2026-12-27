@@ -15,8 +15,8 @@ final class IdempotencyKeyTest extends TestCase
      */
     public static function valid(): iterable
     {
-        yield 'uuid' => ['8e03978e-40d5-43e8-bc93-6894a57f9324', '8e03978e-40d5-43e8-bc93-6894a57f9324'];
-        yield 'quoted uuid' => ['"8e03978e-40d5-43e8-bc93-6894a57f9324"', '8e03978e-40d5-43e8-bc93-6894a57f9324'];
+        yield 'uuid' => ['00000000-0000-4000-8000-000000000001', '00000000-0000-4000-8000-000000000001'];
+        yield 'quoted uuid' => ['"00000000-0000-4000-8000-000000000001"', '00000000-0000-4000-8000-000000000001'];
         yield 'quoted with spaces' => ['"order 42 retry"', 'order 42 retry'];
         yield 'escaped quote' => ['"say \\"hi\\""', 'say "hi"'];
         yield 'escaped backslash' => ['"a\\\\b"', 'a\\b'];

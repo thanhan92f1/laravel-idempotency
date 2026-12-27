@@ -53,8 +53,8 @@ final class ReplayTest extends TestCase
 
     public function testQuotedStructuredFieldKeyEqualsBareKey(): void
     {
-        $this->postJson('/orders', [], ['Idempotency-Key' => '"8e03978e-40d5-43e8-bc93-6894a57f9324"']);
-        $this->postJson('/orders', [], ['Idempotency-Key' => '8e03978e-40d5-43e8-bc93-6894a57f9324'])
+        $this->postJson('/orders', [], ['Idempotency-Key' => '"00000000-0000-4000-8000-000000000001"']);
+        $this->postJson('/orders', [], ['Idempotency-Key' => '00000000-0000-4000-8000-000000000001'])
             ->assertHeader('Idempotent-Replayed', 'true');
 
         self::assertSame(1, Counter::$count);

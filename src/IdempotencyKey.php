@@ -8,7 +8,7 @@ namespace LaravelIdempotency;
  * Parses the value of the Idempotency-Key header.
  *
  * The draft defines the field as a Structured Field String (RFC 9651), for
- * example `Idempotency-Key: "8e03978e-40d5-43e8-bc93-6894a57f9324"`. Many
+ * example `Idempotency-Key: "00000000-0000-4000-8000-000000000001"`. Many
  * clients send the bare value without quotes, so an unquoted token of
  * visible ASCII characters is accepted too and treated as the same key.
  */

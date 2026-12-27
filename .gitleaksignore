@@ -1,0 +1,7 @@
+# False positives in commit 0f98c20: the example key
+# "8e03978e-40d5-43e8-bc93-6894a57f9324" is the sample UUID printed in the
+# IETF Idempotency-Key draft, used in a doc comment and in tests. It is not a
+# credential and has since been replaced with a low-entropy placeholder.
+0f98c20d9b2152911c4568cc3be25085ece3d61a:src/IdempotencyKey.php:generic-api-key:11
+0f98c20d9b2152911c4568cc3be25085ece3d61a:tests/Feature/ReplayTest.php:generic-api-key:56
+0f98c20d9b2152911c4568cc3be25085ece3d61a:tests/Feature/ReplayTest.php:generic-api-key:57
