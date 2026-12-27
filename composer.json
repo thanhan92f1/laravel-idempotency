@@ -39,6 +39,13 @@
     "analyse": "phpstan analyse --memory-limit=1G",
     "lint": "phpcs"
   },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "LaravelIdempotency\\IdempotencyServiceProvider"
+      ]
+    }
+  },
   "config": {
     "sort-packages": true
   },
